@@ -1,0 +1,733 @@
+{
+  "version": 1,
+  "nota": "Pesos en kg agregados: no incluyen la barra ni el peso propio de la máquina.",
+  "ejercicios": [
+    {
+      "id": "press-banca-inclinado-con-barra",
+      "nombre": "Press banca inclinado con barra",
+      "comoHacerlo": "Banco a 30–45°. Junta y baja los omóplatos, pies firmes en el suelo, leve arco lumbar. Baja la barra controlada (~2 s) hasta la parte alta del pecho, bajo las clavículas, con los codos a ~45–60° del torso (no abiertos a 90°). Empuja hacia arriba sin despegar los glúteos del banco.",
+      "queSentir": "Pecho superior (bajo la clavícula) y deltoide anterior; tríceps de apoyo. Si lo sientes casi todo en los hombros, baja la inclinación a ~30° y junta más los omóplatos."
+    },
+    {
+      "id": "press-pecho-inclinado-articulado",
+      "nombre": "Press pecho inclinado articulado",
+      "comoHacerlo": "Ajusta el asiento para que las manijas queden a la altura de la parte alta del pecho. Espalda pegada al respaldo y omóplatos juntos y abajo. Deja que las manijas vuelvan hasta sentir el estiramiento del pecho sin que los hombros se vayan adelante. Empuja sin bloquear de golpe los codos.",
+      "queSentir": "Pecho superior, con buen estiramiento al bajar; deltoide anterior y tríceps de apoyo. Si molesta la parte delantera del hombro, acorta un poco el recorrido abajo."
+    },
+    {
+      "id": "pectoral-fly-apertura-en-maquina",
+      "nombre": "Pectoral fly (apertura en máquina)",
+      "comoHacerlo": "Asiento con las manijas a la altura del pecho medio. Codos levemente flexionados y fijos todo el movimiento (es un abrazo, no un press). Abre hasta sentir estiramiento en el pecho sin que los hombros se vayan adelante. Junta controlado y aprieta 1 s.",
+      "queSentir": "Pecho, sobre todo cuando está estirado (cerca de las axilas). No deberías sentir los bíceps ni la parte delantera del hombro."
+    },
+    {
+      "id": "press-militar-en-maquina",
+      "nombre": "Press militar en máquina",
+      "comoHacerlo": "Asiento con las manijas a la altura de los hombros o un poco más abajo. Espalda apoyada y abdomen firme, sin arquear la zona lumbar. Empuja hasta casi extender los codos y baja controlado hasta la altura de la barbilla o algo más abajo.",
+      "queSentir": "Hombro frontal y lateral (deltoides) y tríceps. Si sientes la zona lumbar, ajusta el respaldo y aprieta el abdomen."
+    },
+    {
+      "id": "elevacion-lateral-con-mancuernas",
+      "nombre": "Elevación lateral con mancuernas",
+      "comoHacerlo": "De pie, torso apenas inclinado adelante, codos levemente flexionados. Sube los brazos hacia los lados (y un poco adelante) guiando con los codos, hasta la altura de los hombros. Sin impulso y sin subir los hombros a las orejas. Baja en ~2 s.",
+      "queSentir": "Parte lateral del hombro (deltoide medio), con ardor localizado. Si lo sientes en el cuello/trapecio, baja el peso y no subas por sobre la línea del hombro."
+    },
+    {
+      "id": "extension-de-triceps-sobre-la-cabeza-en-polea",
+      "nombre": "Extensión de tríceps sobre la cabeza en polea",
+      "comoHacerlo": "Cuerda en polea baja o media. De espaldas a la polea, un pie adelante y torso levemente inclinado. Codos apuntando adelante/arriba, cerca de la cabeza y fijos. Deja que la cuerda baje detrás de la cabeza hasta sentir el estiramiento y extiende los codos por completo.",
+      "queSentir": "Todo el tríceps, sobre todo la parte posterior/interna del brazo (cabeza larga), con estiramiento fuerte abajo. Si molestan los codos, baja el peso y sube las reps."
+    },
+    {
+      "id": "abdominal-en-maquina",
+      "nombre": "Abdominal en máquina",
+      "comoHacerlo": "Enrolla la columna: acerca las costillas a la pelvis, sin tirar con los brazos ni doblar solo la cadera. Exhala al bajar el torso, pausa 1 s y vuelve controlado.",
+      "queSentir": "Abdomen (recto abdominal), contracción en el centro. Si sientes la parte delantera de la ingle (flexores de cadera), baja el peso y concéntrate en enrollar."
+    },
+    {
+      "id": "sentadilla-libre-con-barra",
+      "nombre": "Sentadilla libre con barra",
+      "comoHacerlo": "Barra sobre los trapecios, pies al ancho de hombros con las puntas levemente hacia afuera. Respira hondo y aprieta el abdomen antes de bajar. Baja con cadera y rodillas a la vez, rodillas en dirección de las puntas, hasta al menos el paralelo (cadera a la altura de las rodillas) con la espalda neutra. Sube empujando con todo el pie.",
+      "queSentir": "Cuádriceps, glúteos y aductores (cara interna del muslo). Si sientes la espalda baja, baja el peso y trabaja el apriete del abdomen."
+    },
+    {
+      "id": "peso-muerto-rumano",
+      "nombre": "Peso muerto rumano",
+      "comoHacerlo": "De pie con la barra, rodillas levemente flexionadas y fijas. Lleva la cadera hacia atrás (como cerrando una puerta con el trasero), barra pegada a los muslos y espalda recta. Baja hasta sentir un estiramiento fuerte detrás de los muslos (normalmente entre la rodilla y media tibia) y sube apretando glúteos.",
+      "queSentir": "Isquiotibiales muy estirados y glúteos. Si lo sientes en la espalda baja, estás redondeando o bajando demasiado: acorta el recorrido."
+    },
+    {
+      "id": "curl-femoral-sentado",
+      "nombre": "Curl femoral sentado",
+      "comoHacerlo": "Rodilla alineada con el eje de la máquina, rodillo sobre el tobillo y almohadilla firme sobre los muslos. Inclina el torso levemente adelante para estirar más los isquios. Lleva los talones bajo el asiento, aprieta 1 s y vuelve lento hasta casi extender.",
+      "queSentir": "Parte posterior del muslo (isquiotibiales), sobre todo cerca de la rodilla. Si te dan calambres en la pantorrilla, lleva las puntas de los pies hacia ti."
+    },
+    {
+      "id": "prensa-de-piernas",
+      "nombre": "Prensa de piernas",
+      "comoHacerlo": "Pies al ancho de hombros a media altura de la plataforma. Baja controlado hasta que las rodillas formen ~90° o un poco más, sin que la pelvis se despegue del respaldo. Empuja sin bloquear de golpe las rodillas.",
+      "queSentir": "Cuádriceps principalmente; glúteos cuanto más bajas. Si la zona lumbar se despega del asiento, acorta el recorrido."
+    },
+    {
+      "id": "hip-thrust-maquina-con-polea",
+      "nombre": "Hip thrust (máquina con polea)",
+      "comoHacerlo": "Espalda alta apoyada (justo bajo los omóplatos), pies al ancho de caderas y tibias verticales arriba. Barbilla metida y costillas abajo. Empuja con los talones hasta extender la cadera y aprieta glúteos 1–2 s arriba sin arquear la espalda baja.",
+      "queSentir": "Glúteos, sobre todo en la parte alta del movimiento. Si lo sientes en isquios, acerca los pies; si es en cuádriceps, aléjalos un poco; si es en la espalda baja, mete la pelvis arriba."
+    },
+    {
+      "id": "pantorrillas-en-prensa",
+      "nombre": "Pantorrillas en prensa",
+      "comoHacerlo": "Punta de los pies en el borde inferior de la plataforma, rodillas casi extendidas. Baja los talones hasta el máximo estiramiento, pausa 1–2 s abajo y sube hasta quedar en punta. Sin rebote.",
+      "queSentir": "Pantorrillas (gemelos): estiramiento fuerte abajo y ardor al final de la serie."
+    },
+    {
+      "id": "jalon-al-pecho-lat-pulldown",
+      "nombre": "Jalón al pecho (lat pulldown)",
+      "comoHacerlo": "Agarre algo más ancho que los hombros, muslos firmes bajo el rodillo. Saca pecho e inclínate apenas atrás (10–20°). Inicia bajando los hombros y piensa en llevar los codos hacia abajo, a las costillas, no en tirar con las manos. Barra a la parte alta del pecho, pausa breve y sube controlado hasta estirar por completo arriba. Sin balancearte.",
+      "queSentir": "Dorsales (costados de la espalda, bajo las axilas). Si lo sientes casi todo en bíceps o antebrazos, baja el peso, agarra más suelto (pulgar del mismo lado que los dedos) y concéntrate en los codos."
+    },
+    {
+      "id": "remo-en-polea-agarre-libre",
+      "nombre": "Remo en polea (agarre libre)",
+      "comoHacerlo": "Sentado, pecho alto y espalda neutra. Al inicio deja que los omóplatos se estiren adelante; luego tira llevando los codos atrás pegados al cuerpo y junta los omóplatos. Sin balancear el torso.",
+      "queSentir": "Espalda media (entre los omóplatos) y dorsales. El bíceps solo ayuda."
+    },
+    {
+      "id": "remo-en-maquina-de-recorrido-fijo",
+      "nombre": "Remo en máquina de recorrido fijo",
+      "comoHacerlo": "Pecho apoyado en el soporte (si tiene). Ajusta el asiento para que las manijas queden a la altura del pecho bajo. Estira los brazos por completo adelante y tira con los codos hacia atrás; pausa 1 s apretando la espalda.",
+      "queSentir": "Espalda media y dorsales, con contracción fuerte al final. Es ideal para cargar peso con seguridad."
+    },
+    {
+      "id": "jalon-con-triangulo-agarre-cerrado",
+      "nombre": "Jalón con triángulo (agarre cerrado)",
+      "comoHacerlo": "Agarre neutro con el triángulo. Pecho alto y ligera inclinación atrás. Lleva el triángulo a la parte alta del pecho con los codos bajando cerca del cuerpo. Arriba deja que los dorsales se estiren por completo.",
+      "queSentir": "Dorsales, sobre todo la parte baja (cerca de la cintura), con gran estiramiento arriba."
+    },
+    {
+      "id": "face-pull-en-polea",
+      "nombre": "Face pull en polea",
+      "comoHacerlo": "Cuerda en polea a la altura de la cara. Tira hacia la frente separando las manos, con los codos altos (a la altura de los hombros) y abiertos. Termina con las manos a los lados de la cabeza y pausa 1 s.",
+      "queSentir": "Parte posterior del hombro (deltoide posterior) y zona alta de la espalda. Si lo sientes en el cuello, baja el peso."
+    },
+    {
+      "id": "curl-con-barra-w-z",
+      "nombre": "Curl con barra W/Z",
+      "comoHacerlo": "De pie, codos pegados a los costados y fijos. Sube la barra sin adelantar los codos ni balancear el cuerpo. Baja en ~2 s hasta extender casi por completo.",
+      "queSentir": "Bíceps (parte delantera del brazo). Si sientes la espalda baja, te estás balanceando: baja el peso."
+    },
+    {
+      "id": "curl-martillo-con-mancuernas",
+      "nombre": "Curl martillo con mancuernas",
+      "comoHacerlo": "Palmas mirándose entre sí todo el recorrido, codos fijos a los costados. Sube hasta que el antebrazo quede casi vertical y baja controlado.",
+      "queSentir": "Braquial y braquiorradial (parte externa del brazo y antebrazo superior), además del bíceps."
+    },
+    {
+      "id": "hack-squat",
+      "nombre": "Hack squat",
+      "comoHacerlo": "Espalda y hombros pegados al respaldo, pies a media altura de la plataforma al ancho de hombros. Baja lo más profundo que puedas sin despegar la pelvis (idealmente rodilla bajo 90°). Sube empujando con todo el pie, sin bloquear de golpe.",
+      "queSentir": "Cuádriceps, sobre todo en la parte profunda. Pies más abajo en la plataforma = más cuádriceps; más arriba = más glúteo."
+    },
+    {
+      "id": "estocada-bulgara",
+      "nombre": "Estocada búlgara",
+      "comoHacerlo": "Empeine de atrás apoyado en un banco, pie delantero a ~1 paso largo. Baja recto hasta que la rodilla de atrás casi toque el suelo. Torso algo inclinado adelante = más glúteo; más vertical = más cuádriceps. Haz todas las reps con una pierna y luego con la otra. Al principio puedes apoyarte en algo para equilibrarte.",
+      "queSentir": "Glúteo y cuádriceps de la pierna delantera, con estiramiento fuerte del glúteo abajo. Si trabaja mucho la pierna de atrás, aleja un poco el pie delantero."
+    },
+    {
+      "id": "extension-de-rodilla-leg-extension",
+      "nombre": "Extensión de rodilla (leg extension)",
+      "comoHacerlo": "Rodilla alineada con el eje de la máquina, rodillo sobre el tobillo. Si el respaldo se puede reclinar, reclínalo un poco. Extiende por completo, aprieta 1 s arriba y baja lento hasta que la rodilla quede bien flexionada. Sujeta las manijas para no levantarte del asiento.",
+      "queSentir": "Cuádriceps, en especial la parte frontal del muslo (recto femoral), que la sentadilla casi no trabaja."
+    },
+    {
+      "id": "crunch-en-polea-alta",
+      "nombre": "Crunch en polea alta",
+      "comoHacerlo": "De rodillas frente a la polea alta, cuerda a los lados de la cabeza. Deja la cadera quieta y enrolla el torso llevando los codos hacia los muslos. Exhala al bajar, pausa y sube controlado. Alternativa: elevación de rodillas colgado.",
+      "queSentir": "Abdomen (recto abdominal). Si notas que solo te inclinas desde la cadera, baja el peso y concéntrate en curvar la columna."
+    },
+    {
+      "id": "chest-press-en-maquina",
+      "nombre": "Chest press en máquina",
+      "comoHacerlo": "Manijas a la altura del pecho medio, omóplatos juntos y pegados al respaldo. Deja que las manijas vuelvan hasta sentir estiramiento en el pecho y empuja sin bloquear de golpe.",
+      "queSentir": "Pecho medio, deltoide anterior y tríceps."
+    },
+    {
+      "id": "remo-bajo-supinado",
+      "nombre": "Remo bajo supinado",
+      "comoHacerlo": "Agarre con las palmas hacia arriba al ancho de hombros. Pecho alto: deja que los omóplatos se estiren adelante y tira hacia el ombligo con los codos pegados al cuerpo. Sin balancear el torso.",
+      "queSentir": "Dorsales (parte baja) y espalda media; el bíceps trabaja más que en un remo neutro."
+    },
+    {
+      "id": "pec-deck-inverso",
+      "nombre": "Pec deck inverso",
+      "comoHacerlo": "En la máquina de pec fly, sentado mirando al respaldo, manijas a la altura de los hombros. Brazos casi estirados: abre hacia atrás guiando con los codos hasta que los brazos queden en línea con el cuerpo. Sin subir los hombros.",
+      "queSentir": "Parte posterior del hombro (deltoide posterior). Si lo sientes sobre todo entre los omóplatos, no juntes tanto la espalda y baja el peso."
+    },
+    {
+      "id": "curl-inclinado-con-mancuernas",
+      "nombre": "Curl inclinado con mancuernas",
+      "comoHacerlo": "Banco a ~45–60°, brazos colgando detrás del torso. Codos quietos apuntando al suelo. Sube con las palmas hacia arriba sin adelantar los codos y baja hasta extender por completo.",
+      "queSentir": "Bíceps, con estiramiento fuerte abajo (cerca del hombro). Si molesta la parte delantera del hombro, sube el respaldo."
+    },
+    {
+      "id": "triceps-en-polea",
+      "nombre": "Tríceps en polea",
+      "comoHacerlo": "Barra o cuerda en polea alta. Codos pegados a los costados y fijos, torso levemente inclinado. Extiende por completo, aprieta 1 s y sube hasta que el antebrazo quede un poco sobre la horizontal.",
+      "queSentir": "Tríceps, sobre todo la parte externa del brazo. Si los codos se separan del cuerpo, baja el peso."
+    }
+  ],
+  "dias": [
+    {
+      "id": "dia-1",
+      "nombre": "Día 1",
+      "enfoque": "Empuje: pecho, hombro, tríceps",
+      "items": [
+        {
+          "orden": 1,
+          "ejercicioId": "press-banca-inclinado-con-barra",
+          "cambio": "Se mantiene",
+          "series": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "rir": "1–2",
+          "descanso": "2–3 min",
+          "descansoSeg": 150,
+          "pesoPartida": 15,
+          "carga": "kg en discos (sin barra)",
+          "origenPeso": "Tu peso actual"
+        },
+        {
+          "orden": 2,
+          "ejercicioId": "press-pecho-inclinado-articulado",
+          "cambio": "Se mantiene",
+          "series": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "rir": "1–2",
+          "descanso": "2 min",
+          "descansoSeg": 120,
+          "pesoPartida": 15,
+          "carga": "kg por brazo",
+          "origenPeso": "Tu peso actual"
+        },
+        {
+          "orden": 3,
+          "ejercicioId": "pectoral-fly-apertura-en-maquina",
+          "cambio": "Se mantiene",
+          "series": 3,
+          "repsMin": 10,
+          "repsMax": 12,
+          "rir": "0–1",
+          "descanso": "1–2 min",
+          "descansoSeg": 90,
+          "pesoPartida": 25,
+          "carga": "kg en máquina",
+          "origenPeso": "Tu peso actual"
+        },
+        {
+          "orden": 4,
+          "ejercicioId": "press-militar-en-maquina",
+          "cambio": "Se mantiene",
+          "series": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "rir": "1–2",
+          "descanso": "2 min",
+          "descansoSeg": 120,
+          "pesoPartida": 14,
+          "carga": "kg en máquina",
+          "origenPeso": "Tu peso actual"
+        },
+        {
+          "orden": 5,
+          "ejercicioId": "elevacion-lateral-con-mancuernas",
+          "cambio": "Se mantiene (más reps)",
+          "series": 3,
+          "repsMin": 12,
+          "repsMax": 15,
+          "rir": "0–1",
+          "descanso": "1–1,5 min",
+          "descansoSeg": 75,
+          "pesoPartida": 7,
+          "carga": "kg por mancuerna",
+          "origenPeso": "Tu peso actual"
+        },
+        {
+          "orden": 6,
+          "ejercicioId": "extension-de-triceps-sobre-la-cabeza-en-polea",
+          "cambio": "NUEVO (reemplaza tríceps en polea)",
+          "series": 3,
+          "repsMin": 10,
+          "repsMax": 12,
+          "rir": "1",
+          "descanso": "1–2 min",
+          "descansoSeg": 90,
+          "pesoPartida": 10,
+          "carga": "kg en polea",
+          "origenPeso": "Estimación: ajústalo en la 1ª sesión"
+        },
+        {
+          "orden": 7,
+          "ejercicioId": "abdominal-en-maquina",
+          "cambio": "Se mantiene",
+          "series": 3,
+          "repsMin": 12,
+          "repsMax": 15,
+          "rir": "1",
+          "descanso": "1 min",
+          "descansoSeg": 60,
+          "pesoPartida": 23,
+          "carga": "kg en máquina",
+          "origenPeso": "Tu peso actual"
+        }
+      ]
+    },
+    {
+      "id": "dia-2",
+      "nombre": "Día 2",
+      "enfoque": "Piernas A: sentadilla + posterior",
+      "items": [
+        {
+          "orden": 1,
+          "ejercicioId": "sentadilla-libre-con-barra",
+          "cambio": "Se mantiene",
+          "series": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "rir": "2–3",
+          "descanso": "2–3 min",
+          "descansoSeg": 150,
+          "pesoPartida": 20,
+          "carga": "kg en discos (sin barra)",
+          "origenPeso": "Tu peso actual"
+        },
+        {
+          "orden": 2,
+          "ejercicioId": "peso-muerto-rumano",
+          "cambio": "NUEVO (reemplaza 1 bloque de curl femoral)",
+          "series": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "rir": "2",
+          "descanso": "2–3 min",
+          "descansoSeg": 150,
+          "pesoPartida": 0,
+          "carga": "kg en discos (sin barra)",
+          "origenPeso": "Estimación: parte con la barra sola"
+        },
+        {
+          "orden": 3,
+          "ejercicioId": "curl-femoral-sentado",
+          "cambio": "Se mantiene (1 bloque)",
+          "series": 3,
+          "repsMin": 10,
+          "repsMax": 12,
+          "rir": "0–1",
+          "descanso": "1–2 min",
+          "descansoSeg": 90,
+          "pesoPartida": 36,
+          "carga": "kg en máquina",
+          "origenPeso": "Tu peso actual"
+        },
+        {
+          "orden": 4,
+          "ejercicioId": "prensa-de-piernas",
+          "cambio": "Se mantiene",
+          "series": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "rir": "1–2",
+          "descanso": "2 min",
+          "descansoSeg": 120,
+          "pesoPartida": 60,
+          "carga": "kg en máquina",
+          "origenPeso": "Tu peso actual"
+        },
+        {
+          "orden": 5,
+          "ejercicioId": "hip-thrust-maquina-con-polea",
+          "cambio": "Se mantiene (usa siempre la misma máquina)",
+          "series": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "rir": "1",
+          "descanso": "2 min",
+          "descansoSeg": 120,
+          "pesoPartida": 30,
+          "carga": "kg en polea",
+          "origenPeso": "Tu peso en la máquina de polea"
+        },
+        {
+          "orden": 6,
+          "ejercicioId": "pantorrillas-en-prensa",
+          "cambio": "Se mantiene (con pausa abajo)",
+          "series": 3,
+          "repsMin": 12,
+          "repsMax": 15,
+          "rir": "0–1",
+          "descanso": "1 min",
+          "descansoSeg": 60,
+          "pesoPartida": 30,
+          "carga": "kg en máquina",
+          "origenPeso": "Tu peso actual"
+        }
+      ]
+    },
+    {
+      "id": "dia-3",
+      "nombre": "Día 3",
+      "enfoque": "Tirón: espalda, deltoide posterior, bíceps",
+      "items": [
+        {
+          "orden": 1,
+          "ejercicioId": "jalon-al-pecho-lat-pulldown",
+          "cambio": "Se mantiene (baja el peso)",
+          "series": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "rir": "1–2",
+          "descanso": "2 min",
+          "descansoSeg": 120,
+          "pesoPartida": 30,
+          "carga": "kg en máquina",
+          "origenPeso": "Bajado desde ~35 kg para corregir técnica"
+        },
+        {
+          "orden": 2,
+          "ejercicioId": "remo-en-polea-agarre-libre",
+          "cambio": "Se mantiene",
+          "series": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "rir": "1–2",
+          "descanso": "2 min",
+          "descansoSeg": 120,
+          "pesoPartida": 18,
+          "carga": "kg en polea",
+          "origenPeso": "Tu peso actual"
+        },
+        {
+          "orden": 3,
+          "ejercicioId": "remo-en-maquina-de-recorrido-fijo",
+          "cambio": "Se mantiene",
+          "series": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "rir": "1–2",
+          "descanso": "2 min",
+          "descansoSeg": 120,
+          "pesoPartida": 40,
+          "carga": "kg en máquina",
+          "origenPeso": "Tu peso actual"
+        },
+        {
+          "orden": 4,
+          "ejercicioId": "jalon-con-triangulo-agarre-cerrado",
+          "cambio": "Se mantiene (baja el peso)",
+          "series": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "rir": "1–2",
+          "descanso": "2 min",
+          "descansoSeg": 120,
+          "pesoPartida": 28,
+          "carga": "kg en máquina",
+          "origenPeso": "Bajado desde ~32 kg para corregir técnica"
+        },
+        {
+          "orden": 5,
+          "ejercicioId": "face-pull-en-polea",
+          "cambio": "NUEVO (reemplaza remo supinado de este día)",
+          "series": 3,
+          "repsMin": 12,
+          "repsMax": 15,
+          "rir": "1",
+          "descanso": "1–1,5 min",
+          "descansoSeg": 75,
+          "pesoPartida": 10,
+          "carga": "kg en polea",
+          "origenPeso": "Estimación: ajústalo en la 1ª sesión"
+        },
+        {
+          "orden": 6,
+          "ejercicioId": "curl-con-barra-w-z",
+          "cambio": "Se mantiene",
+          "series": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "rir": "1",
+          "descanso": "1–2 min",
+          "descansoSeg": 90,
+          "pesoPartida": 15,
+          "carga": "kg en discos (sin barra)",
+          "origenPeso": "Tu peso actual"
+        },
+        {
+          "orden": 7,
+          "ejercicioId": "curl-martillo-con-mancuernas",
+          "cambio": "Se mantiene",
+          "series": 3,
+          "repsMin": 10,
+          "repsMax": 12,
+          "rir": "1",
+          "descanso": "1–1,5 min",
+          "descansoSeg": 75,
+          "pesoPartida": 8,
+          "carga": "kg por mancuerna",
+          "origenPeso": "Tu peso actual"
+        }
+      ]
+    },
+    {
+      "id": "dia-4",
+      "nombre": "Día 4",
+      "enfoque": "Piernas B: cuádriceps + glúteo",
+      "items": [
+        {
+          "orden": 1,
+          "ejercicioId": "hack-squat",
+          "cambio": "Se mantiene (1 bloque en vez de 2)",
+          "series": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "rir": "2",
+          "descanso": "2–3 min",
+          "descansoSeg": 150,
+          "pesoPartida": 20,
+          "carga": "kg en discos (sin máquina)",
+          "origenPeso": "Tu peso actual"
+        },
+        {
+          "orden": 2,
+          "ejercicioId": "estocada-bulgara",
+          "cambio": "NUEVO (de tu plan original)",
+          "series": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "rir": "2",
+          "descanso": "1,5–2 min (30–60 s entre piernas)",
+          "descansoSeg": 105,
+          "pesoPartida": 0,
+          "carga": "kg por mancuerna",
+          "origenPeso": "Estimación: parte con tu peso corporal"
+        },
+        {
+          "orden": 3,
+          "ejercicioId": "extension-de-rodilla-leg-extension",
+          "cambio": "Se mantiene",
+          "series": 3,
+          "repsMin": 10,
+          "repsMax": 12,
+          "rir": "0–1",
+          "descanso": "1–2 min",
+          "descansoSeg": 90,
+          "pesoPartida": 29,
+          "carga": "kg en máquina",
+          "origenPeso": "Tu peso actual"
+        },
+        {
+          "orden": 4,
+          "ejercicioId": "curl-femoral-sentado",
+          "cambio": "NUEVO en este día (isquios 2 veces por semana)",
+          "series": 3,
+          "repsMin": 10,
+          "repsMax": 12,
+          "rir": "0–1",
+          "descanso": "1–2 min",
+          "descansoSeg": 90,
+          "pesoPartida": 36,
+          "carga": "kg en máquina",
+          "origenPeso": "Tu peso del día 2"
+        },
+        {
+          "orden": 5,
+          "ejercicioId": "hip-thrust-maquina-con-polea",
+          "cambio": "Se mantiene (usa siempre la misma máquina)",
+          "series": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "rir": "1",
+          "descanso": "2 min",
+          "descansoSeg": 120,
+          "pesoPartida": 30,
+          "carga": "kg en polea",
+          "origenPeso": "Tu peso en la máquina de polea"
+        },
+        {
+          "orden": 6,
+          "ejercicioId": "pantorrillas-en-prensa",
+          "cambio": "NUEVO en este día",
+          "series": 3,
+          "repsMin": 12,
+          "repsMax": 15,
+          "rir": "0–1",
+          "descanso": "1 min",
+          "descansoSeg": 60,
+          "pesoPartida": 30,
+          "carga": "kg en máquina",
+          "origenPeso": "Tu peso del día 2"
+        },
+        {
+          "orden": 7,
+          "ejercicioId": "crunch-en-polea-alta",
+          "cambio": "NUEVO",
+          "series": 3,
+          "repsMin": 12,
+          "repsMax": 15,
+          "rir": "1",
+          "descanso": "1 min",
+          "descansoSeg": 60,
+          "pesoPartida": 15,
+          "carga": "kg en polea",
+          "origenPeso": "Estimación: ajústalo en la 1ª sesión"
+        }
+      ]
+    },
+    {
+      "id": "dia-5",
+      "nombre": "Día 5",
+      "enfoque": "Torso: pecho, espalda, hombro, brazos",
+      "items": [
+        {
+          "orden": 1,
+          "ejercicioId": "chest-press-en-maquina",
+          "cambio": "Se mantiene",
+          "series": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "rir": "1–2",
+          "descanso": "2 min",
+          "descansoSeg": 120,
+          "pesoPartida": 36,
+          "carga": "kg en máquina",
+          "origenPeso": "Tu peso actual"
+        },
+        {
+          "orden": 2,
+          "ejercicioId": "press-pecho-inclinado-articulado",
+          "cambio": "Se mantiene",
+          "series": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "rir": "1–2",
+          "descanso": "2 min",
+          "descansoSeg": 120,
+          "pesoPartida": 15,
+          "carga": "kg por brazo",
+          "origenPeso": "Tu peso actual"
+        },
+        {
+          "orden": 3,
+          "ejercicioId": "remo-bajo-supinado",
+          "cambio": "Se mantiene",
+          "series": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "rir": "1–2",
+          "descanso": "2 min",
+          "descansoSeg": 120,
+          "pesoPartida": 23,
+          "carga": "kg en polea",
+          "origenPeso": "Tu peso actual"
+        },
+        {
+          "orden": 4,
+          "ejercicioId": "jalon-al-pecho-lat-pulldown",
+          "cambio": "Se mantiene (baja el peso)",
+          "series": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "rir": "1–2",
+          "descanso": "2 min",
+          "descansoSeg": 120,
+          "pesoPartida": 30,
+          "carga": "kg en máquina",
+          "origenPeso": "Bajado desde ~35 kg para corregir técnica"
+        },
+        {
+          "orden": 5,
+          "ejercicioId": "elevacion-lateral-con-mancuernas",
+          "cambio": "Se mantiene (más reps)",
+          "series": 3,
+          "repsMin": 12,
+          "repsMax": 15,
+          "rir": "0–1",
+          "descanso": "1–1,5 min",
+          "descansoSeg": 75,
+          "pesoPartida": 8,
+          "carga": "kg por mancuerna",
+          "origenPeso": "Tu peso actual"
+        },
+        {
+          "orden": 6,
+          "ejercicioId": "pec-deck-inverso",
+          "cambio": "NUEVO",
+          "series": 3,
+          "repsMin": 12,
+          "repsMax": 15,
+          "rir": "0–1",
+          "descanso": "1–1,5 min",
+          "descansoSeg": 75,
+          "pesoPartida": 15,
+          "carga": "kg en máquina",
+          "origenPeso": "Estimación: ajústalo en la 1ª sesión"
+        },
+        {
+          "orden": 7,
+          "ejercicioId": "curl-inclinado-con-mancuernas",
+          "cambio": "CAMBIO (reemplaza curl con barra W)",
+          "series": 3,
+          "repsMin": 10,
+          "repsMax": 12,
+          "rir": "1",
+          "descanso": "1–1,5 min",
+          "descansoSeg": 75,
+          "pesoPartida": 6,
+          "carga": "kg por mancuerna",
+          "origenPeso": "Estimación: ajústalo en la 1ª sesión"
+        },
+        {
+          "orden": 8,
+          "ejercicioId": "triceps-en-polea",
+          "cambio": "CAMBIO (reemplaza press francés)",
+          "series": 3,
+          "repsMin": 10,
+          "repsMax": 12,
+          "rir": "1",
+          "descanso": "1–1,5 min",
+          "descansoSeg": 75,
+          "pesoPartida": 14.7,
+          "carga": "kg en polea",
+          "origenPeso": "Tu peso actual (antes día 1)"
+        }
+      ]
+    }
+  ],
+  "guia": [
+    {
+      "titulo": "Progresión doble",
+      "texto": "Mantén el peso y suma repeticiones dentro del rango. Cuando completes todas las series en el máximo del rango con buena técnica, sube el peso: ~2,5 kg en compuestos y el salto más pequeño posible en mancuernas y máquinas de aislamiento."
+    },
+    {
+      "titulo": "Si no llegas al mínimo",
+      "texto": "Si alguna serie queda bajo el mínimo del rango, repite el peso. Si te pasa 2 sesiones seguidas, bájalo 5–10 %."
+    },
+    {
+      "titulo": "RIR",
+      "texto": "Repeticiones en reserva: cuántas reps más podrías haber hecho con buena técnica. En sentadilla, hack squat y peso muerto rumano no vayas al fallo; en aislamientos puedes llegar al fallo en la última serie."
+    },
+    {
+      "titulo": "Calentamiento",
+      "texto": "Antes del primer ejercicio de cada grupo muscular: 1–2 series de aproximación con ~50 % y ~75 % del peso, de pocas reps. No se registran."
+    },
+    {
+      "titulo": "Volumen",
+      "texto": "Apunta a ~10–20 series duras (0–4 reps del fallo) por músculo a la semana. El tonelaje (kg × reps) sirve para ver el progreso dentro de un mismo ejercicio, no para comparar ejercicios."
+    },
+    {
+      "titulo": "Constancia",
+      "texto": "Mantén los ejercicios al menos 8–12 semanas para poder medir el progreso."
+    }
+  ]
+}
